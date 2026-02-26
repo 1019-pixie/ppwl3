@@ -1,0 +1,22 @@
+@import "tailwindcss";
+/* Custom Theme Variable */
+@theme {
+  --color-brand: #0ea5e9;       /* biru custom */
+  --color-brand-light: #7dd3fc; /* biru muda */
+}
+
+/* Custom Component Layer */
+@layer components {
+  .tab {
+    @apply px-4 py-2 text-sm font-medium 
+           border-b-2 border-transparent 
+           text-gray-500 
+           hover:text-brand 
+           hover:border-brand-light 
+           transition;
+  }
+
+  .tab-active {
+    @apply border-brand text-brand;
+  }
+}
